@@ -15,7 +15,7 @@ A structured collection of C# / .NET projects covering Object-Oriented Programmi
 | kalıtım / ÇOK BİÇİMLİLİK (POLYMORPHISM) | OOP | Inheritance & polymorphism examples |
 | STATİK SINIFLAR / enums | OOP | Static classes & enum usage patterns |
 
-> Also see my full desktop database app: [car-real-estate-desktop](https://github.com/rnetehan/acar-real-estate-desktop).
+> Also see my full desktop database app: [emlakci-real-estate-desktop](https://github.com/rnetehan/emlakci-real-estate-desktop).
 
 ---
 
